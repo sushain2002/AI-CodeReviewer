@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Code Reviewer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Highlight.js -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            🤖 AI Code Reviewer
+
+        </div>
+
+        <ul>
+
+            <li>
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Home
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Main -->
+
+    <div class="container">
+
+        <h1 class="page-title">
+
+            AI Powered Code Review
+
+        </h1>
+
+        <p class="subtitle">
+
+            Paste your code below and receive instant AI-powered feedback.
+
+        </p>
+
+        <!-- Controls -->
+
+        <div class="controls">
+
+            <select id="language">
+
+                <option value="java">Java</option>
+
+                <option value="python">Python</option>
+
+                <option value="cpp">C++</option>
+
+                <option value="c">C</option>
+
+                <option value="javascript">JavaScript</option>
+
+                <option value="html">HTML</option>
+
+                <option value="css">CSS</option>
+
+            </select>
+
+            <input
+                type="file"
+                id="fileInput"
+                accept=".java,.cpp,.c,.py,.js,.html,.css">
+
+            <button id="themeBtn">
+
+                🌙 Dark Mode
+
+            </button>
+
+        </div>
+
+        <!-- Code Area -->
+
+        <textarea
+            id="code"
+            placeholder="Paste your source code here..."></textarea>
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+
+            <button id="reviewBtn">
+
+                <i class="fa-solid fa-robot"></i>
+
+                Review Code
+
+            </button>
+
+            <button id="copyBtn">
+
+                <i class="fa-solid fa-copy"></i>
+
+                Copy Review
+
+            </button>
+
+            <button id="pdfBtn">
+
+                <i class="fa-solid fa-file-pdf"></i>
+
+                Download PDF
+
+            </button>
+
+        </div>
+
+        <!-- Loading -->
+
+        <div id="loading">
+
+            <div class="loader"></div>
+
+            <p>
+
+                AI is reviewing your code...
+
+            </p>
+
+        </div>
+
+        <!-- Review Section -->
+
+        <div class="result">
+
+            <h2>
+
+                AI Review Result
+
+            </h2>
+
+            <div id="review">
+
+                Your AI review will appear here...
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            Made with ❤️ using HTML, CSS, JavaScript, Express & Groq AI
+
+        </p>
+
+    </footer>
+
+    <!-- Highlight -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <!-- Markdown -->
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- PDF -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
